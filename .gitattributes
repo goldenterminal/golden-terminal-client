@@ -1,0 +1,6 @@
+* text=auto
+*.md text eol=lf
+session/LICENSE text eol=lf
+SHA256SUMS text eol=lf
+session/session.ps1 -text
+session/session.sh -text
